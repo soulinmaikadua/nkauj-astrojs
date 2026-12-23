@@ -13,6 +13,10 @@ type Props = CollectionEntry<"zaj-tshoob">;
 
 const post = Astro.props;
 const { Content } = await render(post);
+const newProps = {
+  ...post.data,
+  key: "zaj-tshoob",
+};
 ---
 
 <ZajTshoobPage {...newProps}>
